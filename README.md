@@ -72,4 +72,3 @@ equipo:
 - Las tareas se guardan en el navegador (`localStorage`), así que no se pierden al recargar.
 
 ## Cambios en en ropositorio
-
