@@ -71,4 +71,4 @@ equipo:
 - Eliminarlas.
 - Las tareas se guardan en el navegador (`localStorage`), así que no se pierden al recargar.
 
-## Modifique el readme
+## Cambios en en ropositorio
